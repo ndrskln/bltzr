@@ -1,0 +1,18 @@
+{
+    "name": "ndrskln/bltzr",
+    "description": "Laravel package for automated speed camera data retrieval, storage, and location search.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ndrskln\\Bltzr\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ndrskln",
+            "email": "github.com@ndrskln.de"
+        }
+    ],
+    "require": {}
+}
